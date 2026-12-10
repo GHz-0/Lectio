@@ -1,4 +1,3 @@
-cat << 'EOF' > .gitignore
 *.iml
 .gradle
 /local.properties
@@ -13,4 +12,4 @@ cat << 'EOF' > .gitignore
 /captures
 .externalNativeBuild
 .cxx
-EOF
+.kotlin
