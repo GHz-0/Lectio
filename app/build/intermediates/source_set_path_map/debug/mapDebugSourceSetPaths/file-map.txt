@@ -1,0 +1,79 @@
+com.librolens.a528a3_1apis.app-appcompat-1.7.0-0 /Users/ghz/.gradle/caches/8.14.8/transforms/0884d74263e6dfa5cbe6b1bfe00c233e/transformed/appcompat-1.7.0/res
+com.librolens.a528a3_1apis.app-sqlite-framework-release-1 /Users/ghz/.gradle/caches/8.14.8/transforms/0e41ab411a14cc06ce9c771025f0f027/transformed/sqlite-framework-release/res
+com.librolens.a528a3_1apis.app-camera-mlkit-vision-1.4.2-2 /Users/ghz/.gradle/caches/8.14.8/transforms/148e856c95140bd1368195eff388c094/transformed/camera-mlkit-vision-1.4.2/res
+com.librolens.a528a3_1apis.app-savedstate-1.2.1-3 /Users/ghz/.gradle/caches/8.14.8/transforms/14e6df76499679b47766eda82d8d6155/transformed/savedstate-1.2.1/res
+com.librolens.a528a3_1apis.app-room-runtime-release-4 /Users/ghz/.gradle/caches/8.14.8/transforms/17e9e916894c57146dcc984724a60eae/transformed/room-runtime-release/res
+com.librolens.a528a3_1apis.app-material-release-5 /Users/ghz/.gradle/caches/8.14.8/transforms/18c962e141a3064eaba6c39872a8618f/transformed/material-release/res
+com.librolens.a528a3_1apis.app-foundation-layout-release-6 /Users/ghz/.gradle/caches/8.14.8/transforms/1a95222e5ed89ede1311ba2206b32618/transformed/foundation-layout-release/res
+com.librolens.a528a3_1apis.app-navigation-runtime-ktx-2.8.9-7 /Users/ghz/.gradle/caches/8.14.8/transforms/1c8669d413adc579b7717a630e65438c/transformed/navigation-runtime-ktx-2.8.9/res
+com.librolens.a528a3_1apis.app-core-1.15.0-8 /Users/ghz/.gradle/caches/8.14.8/transforms/1fb64977b50f91818f52c6de00d462a3/transformed/core-1.15.0/res
+com.librolens.a528a3_1apis.app-appcompat-resources-1.7.0-9 /Users/ghz/.gradle/caches/8.14.8/transforms/1fec7df229e24c2c2eb0382aea444d80/transformed/appcompat-resources-1.7.0/res
+com.librolens.a528a3_1apis.app-camera-camera2-1.4.2-10 /Users/ghz/.gradle/caches/8.14.8/transforms/2422d4dbafaba3c1db53e2609a59a20f/transformed/camera-camera2-1.4.2/res
+com.librolens.a528a3_1apis.app-material-ripple-release-11 /Users/ghz/.gradle/caches/8.14.8/transforms/256a55b82f2244abb8829420c092d8b0/transformed/material-ripple-release/res
+com.librolens.a528a3_1apis.app-lifecycle-runtime-ktx-release-12 /Users/ghz/.gradle/caches/8.14.8/transforms/2de411b6ae034c80a840e0b7bf5da265/transformed/lifecycle-runtime-ktx-release/res
+com.librolens.a528a3_1apis.app-activity-1.10.1-13 /Users/ghz/.gradle/caches/8.14.8/transforms/309b7166789a36f1247048426d3fdb52/transformed/activity-1.10.1/res
+com.librolens.a528a3_1apis.app-activity-ktx-1.10.1-14 /Users/ghz/.gradle/caches/8.14.8/transforms/363d25c3d1a27b93a2ae58447d036e12/transformed/activity-ktx-1.10.1/res
+com.librolens.a528a3_1apis.app-ui-text-release-15 /Users/ghz/.gradle/caches/8.14.8/transforms/3bcd244ca87e0078ce842fad01db1c61/transformed/ui-text-release/res
+com.librolens.a528a3_1apis.app-camera-view-1.4.2-16 /Users/ghz/.gradle/caches/8.14.8/transforms/3d8a41deccf2a7d87a7d4960f387dca6/transformed/camera-view-1.4.2/res
+com.librolens.a528a3_1apis.app-play-services-base-18.5.0-17 /Users/ghz/.gradle/caches/8.14.8/transforms/40cf1da4db297b3ae9334af1fa74ae7b/transformed/play-services-base-18.5.0/res
+com.librolens.a528a3_1apis.app-startup-runtime-1.1.1-18 /Users/ghz/.gradle/caches/8.14.8/transforms/417fc914736f964377949380f7ed58d8/transformed/startup-runtime-1.1.1/res
+com.librolens.a528a3_1apis.app-graphics-path-1.0.1-19 /Users/ghz/.gradle/caches/8.14.8/transforms/424aaf517dea1ce41c887f12f41c6855/transformed/graphics-path-1.0.1/res
+com.librolens.a528a3_1apis.app-foundation-release-20 /Users/ghz/.gradle/caches/8.14.8/transforms/43b8f006cf96d370ff097d4d10188b8b/transformed/foundation-release/res
+com.librolens.a528a3_1apis.app-ui-util-release-21 /Users/ghz/.gradle/caches/8.14.8/transforms/43d5d03beb861d59aa094e17e2adb63d/transformed/ui-util-release/res
+com.librolens.a528a3_1apis.app-sqlite-release-22 /Users/ghz/.gradle/caches/8.14.8/transforms/4c933bade6496301097c201c6886eac6/transformed/sqlite-release/res
+com.librolens.a528a3_1apis.app-lifecycle-viewmodel-compose-release-23 /Users/ghz/.gradle/caches/8.14.8/transforms/4ddce270f7c3c19bb4a844655f7e6641/transformed/lifecycle-viewmodel-compose-release/res
+com.librolens.a528a3_1apis.app-ui-tooling-data-release-24 /Users/ghz/.gradle/caches/8.14.8/transforms/4eb850ad12c73b2ffca792d5cc3c7804/transformed/ui-tooling-data-release/res
+com.librolens.a528a3_1apis.app-core-viewtree-1.0.0-25 /Users/ghz/.gradle/caches/8.14.8/transforms/57b1fdf21f96ea0614195f22ef65ef15/transformed/core-viewtree-1.0.0/res
+com.librolens.a528a3_1apis.app-emoji2-1.3.0-26 /Users/ghz/.gradle/caches/8.14.8/transforms/610e133b89ec72fd7475ad39a721efda/transformed/emoji2-1.3.0/res
+com.librolens.a528a3_1apis.app-lifecycle-runtime-release-27 /Users/ghz/.gradle/caches/8.14.8/transforms/668e6505d31a26508acd3f3da83e38cc/transformed/lifecycle-runtime-release/res
+com.librolens.a528a3_1apis.app-lifecycle-runtime-compose-release-28 /Users/ghz/.gradle/caches/8.14.8/transforms/6ac79d9d44a2492534db44960af241ee/transformed/lifecycle-runtime-compose-release/res
+com.librolens.a528a3_1apis.app-profileinstaller-1.4.1-29 /Users/ghz/.gradle/caches/8.14.8/transforms/6d00cdbf03aca89cb6c81618a30ea7b2/transformed/profileinstaller-1.4.1/res
+com.librolens.a528a3_1apis.app-tracing-ktx-1.2.0-30 /Users/ghz/.gradle/caches/8.14.8/transforms/6d8f4343102d61cfe8fbec707992153c/transformed/tracing-ktx-1.2.0/res
+com.librolens.a528a3_1apis.app-ui-graphics-release-31 /Users/ghz/.gradle/caches/8.14.8/transforms/71c89f1255bd4db78e8929d73ab4e380/transformed/ui-graphics-release/res
+com.librolens.a528a3_1apis.app-material-icons-core-release-32 /Users/ghz/.gradle/caches/8.14.8/transforms/7422d8535575b0505702d03f8d643758/transformed/material-icons-core-release/res
+com.librolens.a528a3_1apis.app-runtime-saveable-release-33 /Users/ghz/.gradle/caches/8.14.8/transforms/77bdb3b07129914678ed1abd8d8a16fd/transformed/runtime-saveable-release/res
+com.librolens.a528a3_1apis.app-camera-lifecycle-1.4.2-34 /Users/ghz/.gradle/caches/8.14.8/transforms/7c6feddc4a6cfdf4d16fc4f6fad058a7/transformed/camera-lifecycle-1.4.2/res
+com.librolens.a528a3_1apis.app-coil-core-release-35 /Users/ghz/.gradle/caches/8.14.8/transforms/84a468652151264498344f3024d09941/transformed/coil-core-release/res
+com.librolens.a528a3_1apis.app-runtime-release-36 /Users/ghz/.gradle/caches/8.14.8/transforms/84e5f04824b25523d930588643fe143c/transformed/runtime-release/res
+com.librolens.a528a3_1apis.app-play-services-basement-18.4.0-37 /Users/ghz/.gradle/caches/8.14.8/transforms/85f29cca0f6cc4fc52b5dde8f9ba5834/transformed/play-services-basement-18.4.0/res
+com.librolens.a528a3_1apis.app-ui-unit-release-38 /Users/ghz/.gradle/caches/8.14.8/transforms/867ed02a32ad65f2afba685255b52ca2/transformed/ui-unit-release/res
+com.librolens.a528a3_1apis.app-navigation-common-2.8.9-39 /Users/ghz/.gradle/caches/8.14.8/transforms/88bae3c8c639ab7bbf0416e4d3e3249e/transformed/navigation-common-2.8.9/res
+com.librolens.a528a3_1apis.app-savedstate-ktx-1.2.1-40 /Users/ghz/.gradle/caches/8.14.8/transforms/89c199c51143ddfe059e7159353170c6/transformed/savedstate-ktx-1.2.1/res
+com.librolens.a528a3_1apis.app-ui-geometry-release-41 /Users/ghz/.gradle/caches/8.14.8/transforms/8cb668984218604e4933b697b77b3137/transformed/ui-geometry-release/res
+com.librolens.a528a3_1apis.app-ui-release-42 /Users/ghz/.gradle/caches/8.14.8/transforms/8f82c2199137e824b6c0eabec0feb833/transformed/ui-release/res
+com.librolens.a528a3_1apis.app-lifecycle-livedata-core-ktx-2.8.7-43 /Users/ghz/.gradle/caches/8.14.8/transforms/9ebe7ca58c31a7b1109a52ee11c14c2a/transformed/lifecycle-livedata-core-ktx-2.8.7/res
+com.librolens.a528a3_1apis.app-navigation-runtime-2.8.9-44 /Users/ghz/.gradle/caches/8.14.8/transforms/a63f4810bf8c5a69fee8acb62e46ba27/transformed/navigation-runtime-2.8.9/res
+com.librolens.a528a3_1apis.app-navigation-common-ktx-2.8.9-45 /Users/ghz/.gradle/caches/8.14.8/transforms/a6fced87b02be292daaad6c0b2ce565f/transformed/navigation-common-ktx-2.8.9/res
+com.librolens.a528a3_1apis.app-material3-release-46 /Users/ghz/.gradle/caches/8.14.8/transforms/a852e166f175e0df8ccc9c7f57dee7b8/transformed/material3-release/res
+com.librolens.a528a3_1apis.app-material-icons-extended-release-47 /Users/ghz/.gradle/caches/8.14.8/transforms/ab8184eb6ad30aa585739318b24f10a1/transformed/material-icons-extended-release/res
+com.librolens.a528a3_1apis.app-animation-release-48 /Users/ghz/.gradle/caches/8.14.8/transforms/ac4fa2e1d2a15b91c873c0fe96142dc6/transformed/animation-release/res
+com.librolens.a528a3_1apis.app-camera-video-1.4.2-49 /Users/ghz/.gradle/caches/8.14.8/transforms/bb0cbce83e83295d82089d64f620fe3b/transformed/camera-video-1.4.2/res
+com.librolens.a528a3_1apis.app-animation-core-release-50 /Users/ghz/.gradle/caches/8.14.8/transforms/bbb0b284b7d8d6e61e4702a17ae38c7d/transformed/animation-core-release/res
+com.librolens.a528a3_1apis.app-customview-poolingcontainer-1.0.0-51 /Users/ghz/.gradle/caches/8.14.8/transforms/bc1082b5d7c104997c31db15fde96105/transformed/customview-poolingcontainer-1.0.0/res
+com.librolens.a528a3_1apis.app-navigation-compose-2.8.9-52 /Users/ghz/.gradle/caches/8.14.8/transforms/c2114d6323ef80881cfabcc3aa0e90a5/transformed/navigation-compose-2.8.9/res
+com.librolens.a528a3_1apis.app-lifecycle-process-2.8.7-53 /Users/ghz/.gradle/caches/8.14.8/transforms/c636366c0b39a3631eca757ecaee12fc/transformed/lifecycle-process-2.8.7/res
+com.librolens.a528a3_1apis.app-activity-compose-1.10.1-54 /Users/ghz/.gradle/caches/8.14.8/transforms/c8ffbe4ae6fe9011d9cba9c52a7fbff0/transformed/activity-compose-1.10.1/res
+com.librolens.a528a3_1apis.app-lifecycle-viewmodel-release-55 /Users/ghz/.gradle/caches/8.14.8/transforms/c9aee497d62fd084323545b5bf3d21a5/transformed/lifecycle-viewmodel-release/res
+com.librolens.a528a3_1apis.app-ui-tooling-release-56 /Users/ghz/.gradle/caches/8.14.8/transforms/c9c08a3bce30ae329fce2fd1cc66caf0/transformed/ui-tooling-release/res
+com.librolens.a528a3_1apis.app-core-ktx-1.15.0-57 /Users/ghz/.gradle/caches/8.14.8/transforms/ca0cb1f95a0273eec3f1015800b6fbd6/transformed/core-ktx-1.15.0/res
+com.librolens.a528a3_1apis.app-tracing-1.2.0-58 /Users/ghz/.gradle/caches/8.14.8/transforms/cad0e9fd69635b8d884fef85e438e23f/transformed/tracing-1.2.0/res
+com.librolens.a528a3_1apis.app-core-runtime-2.2.0-59 /Users/ghz/.gradle/caches/8.14.8/transforms/cda4af95dad05c8e2735e7bfd5083a96/transformed/core-runtime-2.2.0/res
+com.librolens.a528a3_1apis.app-emoji2-views-helper-1.3.0-60 /Users/ghz/.gradle/caches/8.14.8/transforms/d759a1d32b6015380b767102f697871d/transformed/emoji2-views-helper-1.3.0/res
+com.librolens.a528a3_1apis.app-lifecycle-livedata-2.8.7-61 /Users/ghz/.gradle/caches/8.14.8/transforms/dbe09d4486d96f05df496df8a369d4e4/transformed/lifecycle-livedata-2.8.7/res
+com.librolens.a528a3_1apis.app-ui-tooling-preview-release-62 /Users/ghz/.gradle/caches/8.14.8/transforms/dd96ee1989f44eb6d4868c8fb2005f0d/transformed/ui-tooling-preview-release/res
+com.librolens.a528a3_1apis.app-annotation-experimental-1.4.1-63 /Users/ghz/.gradle/caches/8.14.8/transforms/df26f1c3112b11888d5d2a8772560b69/transformed/annotation-experimental-1.4.1/res
+com.librolens.a528a3_1apis.app-lifecycle-viewmodel-ktx-2.8.7-64 /Users/ghz/.gradle/caches/8.14.8/transforms/e162646cee96d8ac3b9a63ab3b4438b9/transformed/lifecycle-viewmodel-ktx-2.8.7/res
+com.librolens.a528a3_1apis.app-lifecycle-viewmodel-savedstate-2.8.7-65 /Users/ghz/.gradle/caches/8.14.8/transforms/e684cfd4d89eea856456e12d587fbfab/transformed/lifecycle-viewmodel-savedstate-2.8.7/res
+com.librolens.a528a3_1apis.app-fragment-1.5.4-66 /Users/ghz/.gradle/caches/8.14.8/transforms/e71c5c2b1f1e7d5904d33f22a2656c1f/transformed/fragment-1.5.4/res
+com.librolens.a528a3_1apis.app-camera-core-1.4.2-67 /Users/ghz/.gradle/caches/8.14.8/transforms/e93912afcabe953effd65335c7aa285c/transformed/camera-core-1.4.2/res
+com.librolens.a528a3_1apis.app-room-ktx-2.7.2-68 /Users/ghz/.gradle/caches/8.14.8/transforms/f4e285b4c58ce69c6aefeb2d31c64885/transformed/room-ktx-2.7.2/res
+com.librolens.a528a3_1apis.app-lifecycle-livedata-core-2.8.7-69 /Users/ghz/.gradle/caches/8.14.8/transforms/ffe7ac289431ccb92de6128018a63922/transformed/lifecycle-livedata-core-2.8.7/res
+com.librolens.a528a3_1apis.app-res-70 /Users/ghz/Android Studio Projects/Biblio/LibroLens-base/app/build/generated/res/launcherIcon
+com.librolens.a528a3_1apis.app-pngs-71 /Users/ghz/Android Studio Projects/Biblio/LibroLens-base/app/build/generated/res/pngs/debug
+com.librolens.a528a3_1apis.app-resValues-72 /Users/ghz/Android Studio Projects/Biblio/LibroLens-base/app/build/generated/res/resValues/debug
+com.librolens.a528a3_1apis.app-updated_navigation_xml-73 /Users/ghz/Android Studio Projects/Biblio/LibroLens-base/app/build/generated/updated_navigation_xml/debug
+com.librolens.a528a3_1apis.app-packageDebugResources-74 /Users/ghz/Android Studio Projects/Biblio/LibroLens-base/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.librolens.a528a3_1apis.app-packageDebugResources-75 /Users/ghz/Android Studio Projects/Biblio/LibroLens-base/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.librolens.a528a3_1apis.app-debug-76 /Users/ghz/Android Studio Projects/Biblio/LibroLens-base/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.librolens.a528a3_1apis.app-debug-77 /Users/ghz/Android Studio Projects/Biblio/LibroLens-base/app/src/debug/res
+com.librolens.a528a3_1apis.app-main-78 /Users/ghz/Android Studio Projects/Biblio/LibroLens-base/app/src/main/res
